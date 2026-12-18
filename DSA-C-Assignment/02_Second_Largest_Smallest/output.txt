@@ -1,0 +1,7 @@
+Input:
+6
+5 1 5 3 1 4
+
+Output:
+Second largest: 4
+Second smallest: 3

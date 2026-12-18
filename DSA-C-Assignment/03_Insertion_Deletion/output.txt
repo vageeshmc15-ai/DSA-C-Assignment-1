@@ -1,0 +1,9 @@
+Input:
+4
+10 20 30 40
+2 15
+4
+
+Output:
+After insertion: 10 15 20 30 40
+After deletion: 10 15 20 40
